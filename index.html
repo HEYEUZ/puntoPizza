@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    
+    <link href="./CSS/style.css" rel="stylesheet">
+
+    <title>Punto pizza</title>
+</head>
+<body>
+
+    <header id="header">
+        <h1 class="tituloPrincipal">Punto Pizza</h1>
+        <nav>
+            <ul>
+                <a href="#header"><li>Inicio</li></a>
+                <a href="#body"><li>Menú</li></a>
+                <a href="#footer"><li>contacto</li></a>
+                <a href="#footer"><li>Nosotros</li></a>
+                <a href="https://www.google.com/" target="_blank"><li>Google</li></a>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="body">
+        <section class="contenedor_limite animate__animated animate__backInUp sectionUno">
+            <h2>Elegí tu pizza favorita</h2>
+            <div>
+                <p class="primerParrafo">Tenemos un monton de pizzas riquisimas para vos. Son las mejores del barrio. </p>
+            </div>
+        </section>
+        
+        <section class="seccion_tarjeta contenedor_limite animate__animated animate__pulse"> <!--Seccion para hamburguesas-->
+            <div class="tarjeta"> <!--Tajeta uno-->
+                <div>
+                    <img src="./imagenes/Pizza PeperonnI.jpg" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza De Pepperoni</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta dos-->
+                <div>
+                    <img src="./imagenes/Piazza De Jamon Y Queso.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3>Pizza De Jamon Y Queso</h3>
+                    <p>Doble capa de jamon ahumado, queso muzzarella y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta tres-->
+                <div>
+                    <img src="./imagenes/Pizza De Albahaca Y Champiñones.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza De Albahaca Y Champiñones</h3>
+                    <p>albahaca, Champiñones y queso muzarrella...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta tres-->
+                <div>
+                    <img src="./imagenes/Pizza De rucula Y Parmesano.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza De rucula Y Parmesano</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+        </section>
+        <br>
+        <section class="seccion_tarjeta contenedor_limite"> <!--Seccion para hamburguesas-->
+            <div class="tarjeta"> <!--Tajeta uno-->
+                <div>
+                    <img src="./imagenes/Pizza De Muzzarella.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza De Muzzarella</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta dos-->
+                <div>
+                    <img src="./imagenes/Pizza Fugazzeta.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3>Pizza Fugazzeta</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta tres-->
+                <div>
+                    <img src="./imagenes/Pizza Napolitana.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza de Pepperoni</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+           <div class="tarjeta"> <!--Tajeta tres-->
+                <div>
+                    <img src="./imagenes/Pizza Hawaiana.png" alt="pizza uno">
+                </div>
+                <div>
+                    <h3 class="titulo3">Pizza de Pepperoni</h3>
+                    <p>Doble capa de pepperoni ahumado, queso cheddar y...</p>
+                    <p class="precio"><span>$</span>500</p>
+                    <button class="boton">Comprar</button>
+                </div>
+           </div>
+        </section>
+        <br>
+        </section>
+        <section class="contenedorCarrito">
+            <div class="cart">
+                <h2>Carrito</h2>
+                <ul id="lista"></ul>
+                <div>
+                    <button id="vaciar">Vaciar Carrito</button>
+                </div>
+            </div>
+            <div class="total">
+                <p>Total: <span class="totalPrecio"> $0</span>Ars</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="footer">
+        <div>
+            <a href="www.facebook.com" target="_blank"><i class='bxl  bx-facebook-circle' style="font-size: 40px;color: #ffffff" ></i></a> 
+            <a ><i class='bxl  bx-twitter' style="font-size: 40px; color: #ffffff;" ></i> </a>
+        </div>
+    </footer>
+    <script src="./js/main.js" ></script>
+
+</body>
+</html>
